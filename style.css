@@ -46,7 +46,7 @@ nav ul li a:hover {
     justify-content: space-between;
     gap: 2rem;
     padding: 2rem;
-    border: 5px solid aquamarine;
+    border: 3px solid aquamarine;
     background: #fafafa;
 }
 
@@ -59,73 +59,86 @@ padding: 1.5rem;
 .hero-text h3 {
     font-size: 1.2rem;
     color: teal;
-    padding: 1.2rem;
+    padding: 1.5rem;
 }
 
 .hero-text p {
-padding: 1.5rem;
-font-size: 25px;
+    padding: 1.5rem 2.5rem 1.5rem 1.5rem;
+    font-size: 18px;
+    width: 80%;
+    
 }
 
 .hero-img img {
-    width: 100%;
+    width: 300px;
     height: auto;
     border-radius: 12px;
     object-fit: cover;
+    padding-right: 3rem;
 }
 
 .hero-text button {
   padding: 1rem 2rem;
+  margin-left: 1.5rem;
   background-color: teal;
   color: white;
   border: none;
   border-radius: 6px;
+  cursor: pointer;
 }
 .hero-text button:hover {
-  background-color: red;
+  background-color: rgb(136, 23, 23);
 }
 
 /* Second Section */
 
 .about-me {
   display: flex;
+  flex-direction: row-reverse;
   align-items: center;
+  justify-content: space-between;
   gap: 2rem;
-  padding: 2rem;
+  padding: 3rem;
   background-color: #fff8f0;
 }
 
 .about-img {
-  flex: 1; /* image takes space on the left */
+   flex: 1; /*image takes space on the left */
 }
 
 .about-img img {
-  width: 100%;
-  max-width: 100%;
-  border-radius: 10px;
+  width: 450px;
+  height: auto;
+  border-radius: 12px;
   object-fit: cover;
 }
 
 .about-text {
-  flex: 2; /* text takes more space on the right */
+  flex: 2;/* text takes more space on the right */
+  padding: 10px 20px; 
+  
 }
 
 .about-text h3 {
   font-size: 1.2rem;
   color: teal;
+  padding: 1.5rem;
 }
 
 .about-text h2 {
   font-size: 1.8rem;
   color: #444;
+  padding: 1.5rem;
 }
 
 .about-text p {
-  margin: 1rem 0;
+  padding: 1.5rem 2.5rem 1.5rem 1.5rem;
+  font-size: 18px;
 }
 
 .about-text button {
-  padding: 0.6rem 1.2rem;
+  padding: 1rem 2rem;
+  margin-left: 1.5rem;
   background-color: teal;
   color: white;
   border: none;
@@ -134,7 +147,7 @@ font-size: 25px;
 }
 
 .about-text button:hover {
-  background-color: darkcyan;
+  background-color: rgb(136, 23, 23);
 }
 
 /* Footer */
@@ -144,6 +157,7 @@ font-size: 25px;
   color: white;
   padding: 2rem;
   text-align: center;
+  justify-content: space-between;
 }
 
 .img-tools img {
