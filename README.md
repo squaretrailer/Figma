@@ -11,5 +11,5 @@ This project was done by :
     2. Ryan
     3. Calvin
     4. Lynette
-    5. Kangara
+    5. Kagwe
     6. Samson
